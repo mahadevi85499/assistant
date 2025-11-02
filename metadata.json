@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Voice Assistant",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "description": ""
+}
